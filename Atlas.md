@@ -1,1 +1,1 @@
-Used by [Atlas‐Agena](./Atlas-Agena) and [Mercury-Atlas](./Mercury‐Atlas).
+Used by [Atlas-Agena](./Atlas‐Agena) and [Mercury-Atlas](./Mercury‐Atlas).
