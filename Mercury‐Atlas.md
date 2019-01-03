@@ -1,4 +1,4 @@
-Mercury capsule launched atop an Atlas-D
+Mercury capsule launched atop an [Atlas-D](./Atlas)
 
 ## Historical missions
 ### Unmanned
