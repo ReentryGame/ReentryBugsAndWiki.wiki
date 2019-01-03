@@ -1,0 +1,1 @@
+Apollo Lunar Test Article B. Mass-simulator, launched on Apollo 8. Mounted within Spacecraft-Lunar Module Adapter.
