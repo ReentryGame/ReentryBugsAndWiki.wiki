@@ -1,12 +1,13 @@
 
 ## Verbs and nouns
 
-| Verb | Noun | R1          | R2 | R3 |                                                        |
-|------|------|-------------|----|----|--------------------------------------------------------|
-| V05  | N09  | Alarm code? |    |    | See separate list                                      |
-| V35  |      |             |    |    | Lamp test                                              |
-| V37  |      |             |    |    | Start Program                                          |
-| V50  | N25  | XX          |    |    | Please perform checklist (R1 tells you what checklist) |
+| Verb | Noun | R1                    | R2              | R3                 |                                                        |
+|------|------|-----------------------|-----------------|--------------------|--------------------------------------------------------|
+| V05  | N09  | Alarm code?           |                 |                    | See separate list                                      |
+| V35  |      |                       |                 |                    | Lamp test                                              |
+| V37  |      |                       |                 |                    | Start Program                                          |
+| V50  | N25  | XX                    |                 |                    | Please perform checklist (R1 tells you what checklist) |
+| V16  | N62  | Inertial velocity mag | alt rate change | alt rate above pad |                                                        |
 
 ### V05N09 Alarm codes
 
